@@ -31,7 +31,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/patchelf-0.19.3-hee9eb32_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/rattler-build-0.80.1-hf01adef_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.10.23-hbd8a1cb_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/conda-forge-pinning-2026.12.09.09.55.29-hd8ed1ab_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/conda-forge-pinning-2026.12.10.19.34.51-hd8ed1ab_1.conda
       linux-aarch64:
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/_openmp_mutex-4.5-20_gnu.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libgcc-16.2.0-h205dda4_7.conda
@@ -41,9 +41,9 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/patchelf-0.19.3-hfb11796_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/rattler-build-0.80.1-hc342849_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.10.23-hbd8a1cb_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/conda-forge-pinning-2026.12.09.09.55.29-hd8ed1ab_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/conda-forge-pinning-2026.12.10.19.34.51-hd8ed1ab_1.conda
       osx-arm64:
-      - conda: https://conda.anaconda.org/conda-forge/noarch/conda-forge-pinning-2026.12.09.09.55.29-hd8ed1ab_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/conda-forge-pinning-2026.12.10.19.34.51-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/libcxx-23.1.5-hc645fd0_2.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/rattler-build-0.80.1-h2ace698_0.conda
   lint:
@@ -805,14 +805,14 @@ packages:
   run_exports: {}
   size: 130057
   timestamp: 1792772446739
-- conda: https://conda.anaconda.org/conda-forge/noarch/conda-forge-pinning-2026.12.09.09.55.29-hd8ed1ab_1.conda
-  sha256: 06c2578d9c4bc97d7343d9c0fc67eaede38c9f117c0f2d7a76bedd04dffcce1a
-  md5: 12fa790f0a41eabf9354c754ada9e3b5
+- conda: https://conda.anaconda.org/conda-forge/noarch/conda-forge-pinning-2026.12.10.19.34.51-hd8ed1ab_1.conda
+  sha256: 334a6c519ffd7ab4746771b7afa9521e80a95fe71a7c53be2a50b0534497ad17
+  md5: 2552e8310856f8dc56a2474730b9a569
   license: BSD-3-Clause
   license_family: BSD
   run_exports: {}
-  size: 72899
-  timestamp: 1796810136367
+  size: 73366
+  timestamp: 1796931298528
 - conda: https://conda.anaconda.org/conda-forge/noarch/python_abi-3.15-9_cp315.conda
   build_number: 9
   sha256: 976c4a6db967a62385aa633daaab19a929f986b979a7ad836b8b70e15ca7aefd
