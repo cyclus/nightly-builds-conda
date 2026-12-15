@@ -22,7 +22,7 @@ channels = ["https://prefix.dev/cyclus/nightly", "conda-forge"]
 which can be done through the Pixi CLI with
 
 ```console
-pixi workspace channel add --prepend https://prefix.dev/cyclus/nightly
+pixi workspace channel prepend https://prefix.dev/cyclus/nightly
 ```
 
 and then add `cyclus`, `cycamore`, or `cymetric` as workspace dependencies as usual
